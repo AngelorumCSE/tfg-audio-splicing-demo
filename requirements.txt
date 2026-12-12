@@ -1,4 +1,7 @@
 streamlit==1.30.0
+# Streamlit 1.30 no fija la versión de pyarrow, y las más recientes exigen NumPy 2, que no
+# encaja con el numpy de abajo. Sin esta línea la demo no arranca en Streamlit Cloud.
+pyarrow==18.1.0
 numpy==1.26.4
 pandas==2.1.4
 matplotlib==3.8.0
